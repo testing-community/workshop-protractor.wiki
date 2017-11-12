@@ -1,4 +1,4 @@
-# Sesión 1
+# Sección 1
 * [Crear repositorios en Git](https://www.youtube.com/watch?v=ZFExu_kqeeo)
 * [Proteger ramas](https://help.github.com/articles/configuring-protected-branches/)
 * [Agregar Colaboradores](https://help.github.com/articles/inviting-collaborators-to-a-personal-repository/)
