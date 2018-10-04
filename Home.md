@@ -2,5 +2,6 @@ En esta sesión encontrará una guía de los temas necesarios para lograr comple
 
 ## Enlaces Externos:
 
-* [Aprender Github](https://services.github.com/on-demand/intro-to-github/es/)
+* [Guias de Github](https://guides.github.com/activities/hello-world/)
+* [Introduction to Github](https://lab.github.com/githubtraining/introduction-to-github)
 
